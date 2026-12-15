@@ -33,7 +33,7 @@ export default function PostForm({ mode, initialData }: PostFormProps) {
   const textareaRef = useRef<HTMLTextAreaElement>(null);
   const [title, setTitle] = useState(initialData?.title ?? "");
   const [smallTitle, setSmallTitle] = useState(initialData?.smallTitle ?? "");
-  const [writerName, setWriterName] = useState(initialData?.writerName ?? "Admin");
+  const [writerName, setWriterName] = useState(initialData?.writerName ?? "Zoher Kakajiwala");
 
   const initialDateStr = initialData?.postedDate
     ? new Date(initialData.postedDate).toISOString().split("T")[0]
